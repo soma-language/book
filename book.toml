@@ -1,0 +1,6 @@
+[book]
+title = "The Soma Programming Language"
+authors = ["Gabriel Di Lucca Minatel"]
+language = "en"
+
+[output.html]
