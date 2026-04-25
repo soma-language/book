@@ -5582,6 +5582,7 @@ hljs.registerLanguage(
       "else",
       "compose",
       "bind",
+      "theorem",
     ];
 
     const LITERALS = ["True", "False"];
